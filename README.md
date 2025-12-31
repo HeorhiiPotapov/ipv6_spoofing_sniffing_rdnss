@@ -15,7 +15,7 @@ In output:
 Injector require this commands to be executed on preporation steps to work propperly:
 System settings:
 
-    :~$ sudo ip link set dev eth0 promisc
+    :~$ sudo ip link set dev eth0 promisc on
     :~$ sudo sysctl -w net.ipv6.conf.all.accept_ra=0
     :~$ sudo sysctl -w net.ipv6.conf.default.accept_ra=0
     :~$ sudo sysctl -w net.ipv6.conf.all.accept_redirects=0
